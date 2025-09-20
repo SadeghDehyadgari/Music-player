@@ -1,5 +1,6 @@
 # 🎵 Modern Music Player
 
+This project was built to practice and demonstrate JavaScript skills learned through freeCodeCamp.
 A responsive web-based music player built with vanilla JavaScript, HTML5, and CSS3. Play, pause, skip, shuffle, and manage your playlist with a sleek interface.
 
 ## Features
