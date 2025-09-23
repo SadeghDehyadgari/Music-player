@@ -31,7 +31,9 @@ Play, pause, skip, shuffle, and manage your playlist with a sleek interface.
 
 1. Clone this repo:  
 
-  ```console git clone https://github.com/sadeghdehyadgari/Music-player.git```
+```console
+   git clone https://github.com/sadeghdehyadgari/Music-player.git
+```
 
 2. Open index.html in any modern browser
 
